@@ -1,0 +1,2 @@
+This is my new feature.
+Created as part of the Git practice assignment.
